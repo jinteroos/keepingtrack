@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    background-color: #f7f4eb;
+    font-family: Arial, sans-serif;
+    color: #292824;
+}
+
+
+main {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 50px 65px;
+    background-color: #fffdf7;
+
+    background-image: repeating-linear-gradient(
+        transparent,
+        transparent 34px,
+        #dce3e5 35px,
+        #dce3e5 36px
+    );
+
+    border-left: 2px solid #e8b5bd;
+    box-shadow: 2px 3px 12px rgba(0,0,0,0.08);
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+nav a {
+    color: #292824;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #c77f8c;
+}
+
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 35px;
+}
+
+
+p {
+    font-size: 16px;
+    line-height: 2.2;
+    margin-bottom: 25px;
+}
+
+
+main p a {
+    color: #bd7585;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    font-weight: bold;
+}
+
+main p a:hover {
+    color: #292824;
+}
+
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+.date {
+    color: #bd7585;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+@font-face {
+    font-family: 'Simply Olive';
+    src: url('../fonts/Simply Olive DEMO.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Supersonic';
+    src: url('../fonts/Supersonic Rocketship.ttf') format('truetype');
+}
+
+
+body {
+    font-family: 'Simply Olive', cursive;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Supersonic', cursive;
+}
+
+.date {
+    font-family: 'Supersonic', cursive;
+    font-size: 16px;
+    color: #bd7585;
+    letter-spacing: 2px;
+}
+
+.journal-link {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.journal-photo {
+    width: 550px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.journal-link {
+    transition: transform 0.3s ease;
+}
+
+.journal-link:hover {
+    transform: scale(1.2);
+}
+.journal-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.arrow {
+    width: 65px;
+    height: 65px;
+}
+.info-arrow {
+    font-size: 35px;
+}
+.info-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+
+    font-family: 'Supersonic', cursive;
+    color: #bd7585;
+    text-decoration: none;
+    font-size: 20px;
+
+    margin-top: 30px;
+    transition: 0.3s ease;
+}
+
+.info-link:hover {
+    color: #292824;
+    transform: translateY(5px);
+}
